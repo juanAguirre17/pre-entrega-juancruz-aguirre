@@ -1,0 +1,17 @@
+Producto: 
+Es la entidad base. Su resposabilidad es representar un producto individual del catálogo. Modela un producto con sus atributos básicos.
+
+
+LineaPedido: 
+Es un detalle de pedido que combina un producto + cantidad. Su responsabilidad es representar una línea dentro de un pedido.
+Es usada por Pedido para construir la lista de productos comprados. 
+
+
+Pedido: 
+Es el contenedor de varias líneas de pedido. Su responsabilidad es representar un pedido completo (una compra). Es la clase que gestiona el conjunto 
+de productos comprados y su importe total. Coordina las LineaPedido y mantiene la coherencia del stock.
+
+
+ProductoService: 
+Es el gestor del catálogo de productos. Su resposabilidad es administrar la colección de productos disponibles. Mantiene una lista de Productos
+y permite: agregar, buscar, eliminar y mostrar Productos.
